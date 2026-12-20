@@ -1,0 +1,6 @@
+{
+  "name": "Smart Grocery",
+  "description": "Multi-vendor grocery ordering SaaS platform built with the MERN stack for Warangal local shops, featuring English and Telugu support, Shop Owner and Super Admin dashboards, cart, checkout, COD, and Razorpay payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
